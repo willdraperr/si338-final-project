@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="../css/model-style.css">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/instruments.css">
 
 </head>
 
@@ -25,7 +26,7 @@
     HEADER
     =================================== -->
 
-    <header class="header" style="--card-bg: #746C5F">
+    <header class="header" style="--card-bg: #2C2720">
 
         <div class="header_nav">
             <div class="nav">
@@ -52,7 +53,17 @@
             </div>
         </div>
 
-        <div class="header-content"></div>
+        <div class="header-content header-content_instrument">
+            <figure class="instrument">
+                <div class="instrument_art" data-instrument="transit"></div>
+                <figcaption class="instrument_caption">
+                    <div class="instrument_blurb">
+                        <span class="instrument_name">Surveyor’s transit</span>
+                        Surveyors flip a transit’s telescope upside down and measure the same angle again to expose errors the first reading would have hidden.
+                    </div>
+                </figcaption>
+            </figure>
+        </div>
 
     </header>
 
@@ -250,6 +261,8 @@
         el.addEventListener('mouseleave', () => el.style.transform = 'scale(1)');
     });
 </script>
+
+<script src="../js/instruments.js"></script>
 
 </main>
 

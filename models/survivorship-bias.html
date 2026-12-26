@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="../css/model-style.css">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/instruments.css">
 
 </head>
 
@@ -25,7 +26,7 @@
     HEADER
     =================================== -->
 
-    <header class="header" style="--card-bg: #441812">
+    <header class="header" style="--card-bg: #1E2119">
 
         <div class="header_nav">
             <div class="nav">
@@ -52,7 +53,17 @@
             </div>
         </div>
 
-        <div class="header-content"></div>
+        <div class="header-content header-content_instrument">
+            <figure class="instrument">
+                <div class="instrument_art" data-instrument="radar"></div>
+                <figcaption class="instrument_caption">
+                    <div class="instrument_blurb">
+                        <span class="instrument_name">Radar scope</span>
+                        A radar scope shows only the signals that return to it, so anything that never sends one back is missing from the picture.
+                    </div>
+                </figcaption>
+            </figure>
+        </div>
 
     </header>
 
@@ -189,7 +200,7 @@
 
                 <div class="further-reading">
                     <a href="https://fs.blog/survivorship-bias/" target="_blank" style="text-decoration: none; color: inherit; align-self: stretch;">
-                        <div class="source" style="--source-accent: #441812;">
+                        <div class="source" style="--source-accent: #5F6A52;">
                             <div class="source_text">
                                 <article class="text_header b1">
                                     "Survivorship Bias: The Tale of Forgotten Failures"
@@ -258,6 +269,8 @@
         el.addEventListener('mouseleave', () => el.style.transform = 'scale(1)');
     });
 </script>
+
+<script src="../js/instruments.js"></script>
 
 </main>
 

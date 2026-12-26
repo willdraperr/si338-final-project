@@ -1,0 +1,219 @@
+/* instruments.css */
+
+/* ===================================
+    MODEL PAGE HEADER
+    =================================== */
+
+.header_nav .header-content{
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.header_nav h1{
+    margin: 0;
+}
+
+.header-content_instrument{
+    padding: 1.25rem var(--model_header-margin, 1.25rem) 1.5rem;
+}
+
+.instrument{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+    color: #E9DEC4;
+}
+
+/* on wide screens the drawing shrinks so the sentence below it stays in view */
+.instrument_art{
+    width: min(100%, var(--model_illustration-size, 346px));
+    aspect-ratio: 520 / 440;
+}
+
+.instrument_button{
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: 1.25rem;
+    background: none;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.instrument_button:focus-visible{
+    outline: 0.1875rem solid #F3F0EE;
+    outline-offset: 0.375rem;
+}
+
+.instrument_caption{
+    overflow: hidden;
+    width: 100%;
+    max-width: 46rem;
+    padding-top: 1rem;
+}
+
+.instrument_blurb{
+    text-align: center;
+    text-wrap: balance;
+    font-family: var(--fonts-style-body, "General Sans Variable");
+    font-size: clamp(1rem, 0.9rem + 0.35vw, 1.1875rem);
+    font-weight: 500;
+    line-height: 1.55;
+}
+
+.instrument_name{
+    display: block;
+    margin-bottom: 0.2rem;
+    font-family: var(--fonts-style-heading, "Source Serif 4");
+    font-size: 1.35em;
+    font-style: italic;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+@media (min-width: 807px) {
+    .instrument_art{
+        width: clamp(250px, calc((100svh - 25rem) * 1.18), var(--model_illustration-size, 521px));
+    }
+}
+
+/* with a mouse, the sentence slides down from under the drawing on hover.
+   on phones and tablets it is always there. */
+@media (hover: hover) and (pointer: fine) {
+    .instrument_caption{
+        min-height: 7.25rem;
+    }
+
+    .instrument_blurb{
+        transform: translateY(-110%);
+        opacity: 0;
+        transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.25s;
+    }
+
+    .is-open .instrument_blurb{
+        transform: none;
+        opacity: 1;
+    }
+}
+
+@media (hover: hover) and (pointer: fine) and (max-width: 806px) {
+    .instrument_caption{
+        min-height: 10.5rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .instrument_blurb{
+        transition: none;
+    }
+}
+
+/* ===================================
+    HOME PAGE CARDS
+    =================================== */
+
+.card_header{
+    position: relative;
+}
+
+.card_instrument{
+    position: absolute;
+    inset: 1.25rem;
+}
+
+.card_instrument .line-art{
+    height: 100%;
+}
+
+/* ===================================
+    LINE DRAWINGS
+    =================================== */
+
+.line-art{
+    --line: #E9DEC4;
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* parts are filled with the page color, so nearer ones hide what is behind them */
+.line-art .part{
+    fill: var(--card-bg);
+    stroke: var(--line);
+    stroke-width: 1.8;
+}
+
+.line-art .solid{
+    fill: var(--line);
+}
+
+.line-art .detail,
+.line-art .guide{
+    stroke: var(--line);
+    stroke-width: 1.6;
+}
+
+.line-art .thin{
+    stroke-width: 1;
+}
+
+.line-art .guide.thin{
+    opacity: 0.45;
+}
+
+.line-art .hand{
+    stroke: var(--line);
+}
+
+.line-art .trace{
+    stroke: var(--line);
+    stroke-width: 2.5;
+}
+
+.line-art .missing{
+    stroke: var(--line);
+    stroke-width: 1.5;
+    stroke-dasharray: 3 3;
+}
+
+.line-art .glow{
+    fill: var(--line);
+    opacity: 0.12;
+}
+
+.line-art .glow.strong{
+    opacity: 0.28;
+}
+
+/* bars and rings are two strokes, a wide light one with a narrower one
+   in the page color on top, which leaves a pair of parallel lines */
+.line-art .bar-edge,
+.line-art .ring-edge{
+    stroke: var(--line);
+}
+
+.line-art .bar,
+.line-art .ring{
+    stroke: var(--card-bg);
+}
+
+.line-art .ring-edge{ stroke-width: 10; }
+.line-art .ring{ stroke-width: 6.4; }
+
+.line-art .ring-edge.wide{ stroke-width: 18; }
+.line-art .ring.wide{ stroke-width: 14.4; }
+
+.line-art .ring-edge.gimbal{ stroke-width: 16; }
+.line-art .ring.gimbal{ stroke-width: 12.4; }
+
+.line-art .ring-edge.wheel,
+.line-art .ring-edge.zodiac{ stroke-width: 13; }
+.line-art .ring.wheel,
+.line-art .ring.zodiac{ stroke-width: 9.4; }

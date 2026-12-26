@@ -15,6 +15,7 @@
     <link rel="stylesheet" href="css/main-style.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/instruments.css">
 
 </head>
 
@@ -65,7 +66,9 @@
          <a href="models/first-principles.html" class="card-link">
             <div class="card-container">
                 <div class="card">
-                    <div class="card_header" style="--card-bg: #90643C"></div>
+                    <div class="card_header" style="--card-bg: #33210F">
+                        <div class="card_instrument" data-instrument="chronometer" data-card></div>
+                    </div>
                     <div class="card_text">
                         <h2 class="text_header">First Principles</h2>
                         <div class="text_body">
@@ -82,7 +85,9 @@
         <a href="models/inversion.html" class="card-link">
             <div class="card-container">
                 <div class="card">
-                    <div class="card_header" style="--card-bg: #746C5F"></div>
+                    <div class="card_header" style="--card-bg: #2C2720">
+                        <div class="card_instrument" data-instrument="transit" data-card></div>
+                    </div>
                     <div class="card_text">
                         <h2 class="text_header">Inversion</h2>
                         <div class="text_body">
@@ -99,7 +104,9 @@
         <a href="models/second-order-thinking.html" class="card-link">
             <div class="card-container">
                 <div class="card">
-                    <div class="card_header" style="--card-bg: #6D6F5B"></div>
+                    <div class="card_header" style="--card-bg: #262A1C">
+                        <div class="card_instrument" data-instrument="orrery" data-card></div>
+                    </div>
                     <div class="card_text">
                         <h2 class="text_header">Second-Order Thinking</h2>
                         <div class="text_body">
@@ -115,7 +122,9 @@
         <a href="models/circle-of-confidence.html" class="card-link">
             <div class="card-container">
                 <div class="card">
-                    <div class="card_header" style="--card-bg: #7C6964"></div>
+                    <div class="card_header" style="--card-bg: #35221D">
+                        <div class="card_instrument" data-instrument="astrolabe" data-card></div>
+                    </div>
                     <div class="card_text">
                         <h2 class="text_header">Circle of Competence</h2>
                         <div class="text_body">
@@ -131,7 +140,9 @@
         <a href="models/occams-razor.html" class="card-link">
             <div class="card-container">
                 <div class="card">
-                    <div class="card_header" style="--card-bg: #091A36"></div>
+                    <div class="card_header" style="--card-bg: #0B1830">
+                        <div class="card_instrument" data-instrument="analyzer" data-card></div>
+                    </div>
                     <div class="card_text">
                         <h2 class="text_header">Occam's Razor</h2>
                         <div class="text_body">
@@ -147,7 +158,9 @@
         <a href="models/map-territory.html" class="card-link">
             <div class="card-container">
                 <div class="card">
-                    <div class="card_header" style="--card-bg: #597271"></div>
+                    <div class="card_header" style="--card-bg: #17302F">
+                        <div class="card_instrument" data-instrument="compass" data-card></div>
+                    </div>
                     <div class="card_text">
                         <h2 class="text_header">Map vs. Territory</h2>
                         <div class="text_body">
@@ -163,7 +176,9 @@
         <a href="models/feedback-loops.html" class="card-link">
             <div class="card-container">
                 <div class="card">
-                    <div class="card_header" style="--card-bg: #A4423E"></div>
+                    <div class="card_header" style="--card-bg: #431A17">
+                        <div class="card_instrument" data-instrument="governor" data-card></div>
+                    </div>
                     <div class="card_text">
                         <h2 class="text_header">Feedback Loops</h2>
                         <div class="text_body">
@@ -179,7 +194,9 @@
         <a href="models/margin-of-saftey.html" class="card-link">
             <div class="card-container">
                 <div class="card">
-                    <div class="card_header" style="--card-bg: #836B12"></div>
+                    <div class="card_header" style="--card-bg: #352A08">
+                        <div class="card_instrument" data-instrument="gauge" data-card></div>
+                    </div>
                     <div class="card_text">
                         <h2 class="text_header">Margin of Saftey</h2>
                         <div class="text_body">
@@ -195,7 +212,9 @@
         <a href="models/survivorship-bias.html" class="card-link">
             <div class="card-container">
                 <div class="card">
-                    <div class="card_header" style="--card-bg: #441812"></div>
+                    <div class="card_header" style="--card-bg: #1E2119">
+                        <div class="card_instrument" data-instrument="radar" data-card></div>
+                    </div>
                     <div class="card_text">
                         <h2 class="text_header">Survivorship Bias</h2>
                         <div class="text_body">
@@ -253,6 +272,8 @@
         el.addEventListener('mouseleave', () => el.style.transform = 'scale(1)');
     });
 </script>
+
+<script src="js/instruments.js"></script>
 
 
 </html>
