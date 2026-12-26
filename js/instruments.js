@@ -112,7 +112,7 @@
             return {
                 intro: (t) => { k = 1 - smooth(ramp(t, 0.08, 1)); turn = 130 * easeOut(t); draw(); },
                 run: (dt, on) => {
-                    k = Math.min(1, Math.max(0, k + (on ? dt : -dt) ));
+                    k = Math.min(1, Math.max(0, k + (on ? dt : -dt)));
                     turn += dt * (on ? 60 : k > 0 ? 40 : 0);
                     draw();
                     return on || k > 0;
